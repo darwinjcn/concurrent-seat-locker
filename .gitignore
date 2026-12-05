@@ -1,0 +1,33 @@
+# Dependencias
+node_modules/
+
+# Build
+dist/
+build/
+
+# Test coverage
+coverage/
+
+# Resultados de benchmarks
+benchmarks/results/
+
+# Logs
+*.log
+logs/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Variables de entorno (secretos)
+.env
+.env.local
+.env.*.local
+
+# Prisma
+prisma/*.db
+prisma/dev.db
+
+# IDE
+.vscode/
+.idea/

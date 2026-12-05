@@ -1,0 +1,2 @@
+para que sepas, el nombre de la carpeta local se llama concurrent-seat-locker
+me gustaría cambiar el nombre de la app porque estuve viendo en la web y ahi varios productos con ese nombre y no quiero conflictos a futuro, para evitar hacer una reestructuración, recomiéndame un nombre o una palabra adicional al nombre la app, lo demás puede quedarse tal cual esta.
