@@ -175,12 +175,21 @@ $env:STRATEGY="redis_hold";  $env:SEAT="S44"; k6 run scenarios/single_seat.js
 
 ### Capturas
 
-| | |
-|---|---|
-| Docker Compose | ![Docker Compose](docs/docker-compose.png) |
-| Health check | ![Health check](docs/health-check.png) |
-| k6 — naive (bug de carrera) | ![k6 naive](docs/k6-naive.png) |
-| k6 — pessimistic (correcto) | ![k6 pessimistic](docs/k6-pessimistic.png) |
+#### Docker Compose
+
+![Docker Compose](docs/docker-compose.png)
+
+#### Health check
+
+![Health check](docs/health-check.png)
+
+#### k6 — naive (bug de carrera)
+
+![k6 naive](docs/k6-naive.png)
+
+#### k6 — pessimistic (correcto)
+
+![k6 pessimistic](docs/k6-pessimistic.png)
 
 ## Interpretación
 
