@@ -1,12 +1,12 @@
 # SeatVault
 
-![Node](https://img.shields.io/badge/Node.js-20-339933?logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-10-E0234E?logo=nestjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-7-DC382D?logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
-![k6](https://img.shields.io/badge/Benchmark-k6-7D64C8?logo=grafana&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green)
+![Node](https://img.shields.io/badge/Node.js-20-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-10-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-7-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![k6](https://img.shields.io/badge/Benchmark-k6-7D64C8?style=for-the-badge&logo=grafana&logoColor=white)
+![License](https://img.shields.io/badge/Licencia-MIT-green?style=for-the-badge)
 
 Sistema de reserva de asientos para eventos con control de concurrencia. Implementa **cuatro estrategias de bloqueo de asiento** y las compara bajo carga extrema con k6: 1.000 usuarios simultáneos intentando comprar **el mismo asiento**.
 
@@ -240,4 +240,14 @@ concurrent-seat-locker/
 
 ## Licencia
 
-MIT
+Este proyecto se distribuye bajo la [Licencia MIT](https://github.com/darwinjcn/concurrent-seat-locker/blob/main/LICENSE), una de las licencias de código abierto más permisivas y utilizadas.
+
+En términos prácticos, la licencia MIT te permite:
+
+- **Usar** el software para cualquier propósito, personal o comercial.
+- **Copiar, modificar y distribuir** el código, en original o en versiones derivadas.
+- **Incorporarlo** en proyectos propios, incluso privativos, sin obligación de liberarlos.
+
+El único requisito es conservar el aviso de copyright y el texto de la licencia en todas las copias o partes sustanciales del software. El software se proporciona "tal cual", **sin garantía de ningún tipo** y sus autores no se hacen responsables por daños derivados de su uso.
+
+El texto completo está en el archivo [LICENSE](https://github.com/darwinjcn/concurrent-seat-locker/blob/main/LICENSE).
